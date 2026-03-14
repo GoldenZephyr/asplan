@@ -1,12 +1,13 @@
 (define (domain exploration_test)
     (:requirements :typing :adl)
 
-    (:types sgobject place - object
-            box - sgobject)
+    (:types sgobject location - object
+            place frontier - location
+            food box - sgobject)
 
     (:predicates
         (at ?p - place)
-        (connected ?p1 - place ?p2 - place)
+        (connected ?p1 - location ?p2 - location)
         (obj ?o - sgobject)
         (obj-at ?o - sgobject ?p - place)
         (hand-free)
